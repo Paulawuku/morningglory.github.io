@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Morning Glory | Graphic Design & Creative Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Graphic designer specializing in CorelDraw, learning Photoshop and Canva. Modern design portfolio.">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- NAVBAR (no changes needed) -->
+    <nav class="navbar">
+        <div class="logo">
+            <span class="logo-text">MG</span>
+            <span class="logo-dot"></span>
+        </div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active-link">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#work">Work</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="menu-toggle" id="menuToggle">☰</div>
+        </div>
+        
+        <button class="hire-btn" onclick="location.href='#contact'">
+            <span>Hire Me</span>
+            <i class="fas fa-arrow-right"></i>
+        </button>
+    </nav>
+
+    <!-- HERO SECTION (update stats to match your reality) -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">✨ Graphic Designer & Creative</span>
+            <h1 class="hero-title">
+                Where <span class="gradient-text">CorelDraw</span> Expertise<br>
+                Meets <span class="gradient-text">Digital</span> Evolution
+            </h1>
+            <p class="hero-description">
+                <!-- 👇 UPDATE THIS TEXT TO YOUR STORY -->
+                6+ years mastering CorelDraw · Currently exploring Photoshop & Canva<br>
+                Building bridges between traditional design and modern tools
+            </p>
+            
+            <div class="hero-stats">
+                <!-- 👇 UPDATE THESE NUMBERS TO YOUR REAL STATS -->
+                <div class="hero-stat-item">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Years Design</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="stat-number">90+</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="hero-stat-item">
+                    <span class="stat-number">35+</span>
+                    <span class="stat-label">Happy Clients</span>
+                </div>
+            </div>
+            
+            <div class="hero-actions">
+                <a href="#work" class="btn-primary">
+                    View My Work
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#contact" class="btn-outline">
+                    Let's Talk
+                </a>
+            </div>
+        </div>
+        
+        <div class="hero-visual">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="designer-tools">
+                <div class="tool-icon"><i class="fas fa-pencil-ruler"></i></div>
+                <div class="tool-icon"><i class="fas fa-palette"></i></div>
+                <div class="tool-icon"><i class="fas fa-magic"></i></div>
+                <div class="tool-icon"><i class="fas fa-code"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION - THIS IS WHERE YOU ADD YOUR REAL PHOTO -->
+    <section class="about" id="about">
+        <div class="section-header">
+            <span class="section-subtitle">About Me</span>
+            <h2 class="section-title">Crafting Visual Stories</h2>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="about-container">
+            <div class="about-left">
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <!-- 👇 OPTION 1: Replace with your REAL PHOTO (recommended) -->
+                        <img src="images/me.png" alt="Morning Glory" class="profile-photo">
+                        
+                        <!-- 👇 OPTION 2: If you don't have a photo yet, keep the initials -->
+                        <!-- <span class="initials">MG</span> -->
+                    </div>
+                    <div class="experience-badge">
+                        <!-- 👇 UPDATE YOUR EXPERIENCE YEARS -->
+                        <span class="years">3+</span>
+                        <span class="text">Years<br>Experience</span>
+                    </div>
+                </div>
+                
+                <div class="tool-mastery">
+                    <h4>Tool Mastery</h4>
+                    <div class="tool-grid">
+                        <!-- 👇 ADJUST THESE BASED ON YOUR REAL SKILL LEVELS -->
+                        <div class="tool-item master">
+                            <i class="fas fa-crown"></i>
+                            <span>CorelDraw</span>
+                        </div>
+                        <div class="tool-item learning">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Photoshop</span>
+                        </div>
+                        <div class="tool-item intermediate">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Canva</span>
+                        </div>
+                        <div class="tool-item beginner">
+                            <i class="fas fa-code"></i>
+                            <span>HTML/CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-right">
+                <p class="about-intro">
+                    <!-- 👇 WRITE YOUR OWN INTRODUCTION HERE -->
+                    I'm a passionate graphic designer with 3+ years of experience in CorelDraw, 
+                    creating stunning visual identities, logos, and print materials for businesses 
+                    across Ghana. Now I'm expanding my skills into digital design.
+                </p>
+                
+                <div class="personal-journey">
+                    <i class="fas fa-quote-left"></i>
+                    <p>
+                        <!-- 👇 TELL YOUR PERSONAL STORY HERE -->
+                        My journey started with <strong>CorelDraw</strong> 3 years ago, creating logos and print materials. 
+                        Now I'm expanding my creative toolkit — learning <strong>Photoshop</strong> for photo manipulation 
+                        and <strong>Canva</strong> for quick social media designs. Every day is a new design adventure.
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <!-- 👇 UPDATE THESE NUMBERS TO YOUR REAL STATS -->
+                    <div class="stat-card">
+                        <span class="counter" data-target="44">3</span>
+                        <span class="stat-card-label">Skills Learned</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="counter" data-target="54">3</span>
+                        <span class="stat-card-label">Tools Mastered</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="counter" data-target="39">39</span>
+                        <span class="stat-card-label">Components Built</span>
+                    </div>
+                </div>
+
+                <div class="skill-bars">
+                    <!-- 👇 ADJUST THESE PERCENTAGES TO YOUR REAL SKILL LEVELS -->
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <span>CorelDraw <em>(Expert)</em></span>
+                            <span>95%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill corel" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <span>Photoshop <em>(Learning)</em></span>
+                            <span>45%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill photoshop" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <span>Canva <em>(Growing)</em></span>
+                            <span>30%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill canva" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-bar-item">
+                        <div class="skill-info">
+                            <span>HTML/CSS <em>(Beginner)</em></span>
+                            <span>70%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill html-css" style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION (no changes needed) -->
+    <section class="services" id="services">
+        <div class="section-header">
+            <span class="section-subtitle">What I Do</span>
+            <h2 class="section-title">Design Services</h2>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-pencil-ruler"></i>
+                </div>
+                <h3>CorelDraw <span>Expert</span></h3>
+                <p>Logo design, brand identity, brochures, business cards, and print-ready artwork with precision and creativity.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Vector Illustrations</li>
+                    <li><i class="fas fa-check"></i> Brand Guidelines</li>
+                    <li><i class="fas fa-check"></i> Print Design</li>
+                </ul>
+            </div>
+
+            <div class="service-card featured">
+                <div class="service-icon">
+                    <i class="fas fa-magic"></i>
+                </div>
+                <h3>Canva <span>Growing</span></h3>
+                <p>Social media graphics, presentations, marketing materials, and quick-turnaround visual content.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Social Posts</li>
+                    <li><i class="fas fa-check"></i> Presentations</li>
+                    <li><i class="fas fa-check"></i> Marketing Collateral</li>
+                </ul>
+                <div class="featured-badge">Learning</div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-palette"></i>
+                </div>
+                <h3>Photoshop <span>Beginner</span></h3>
+                <p>Photo retouching, compositing, and creative manipulations as I grow my skills in this powerful tool.</p>
+                <ul class="service-features">
+                    <li><i class="fas fa-check"></i> Photo Editing</li>
+                    <li><i class="fas fa-check"></i> Basic Compositing</li>
+                    <li><i class="fas fa-check"></i> Color Correction</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION - THIS IS WHERE YOU ADD YOUR REAL PROJECTS -->
+    <section class="work" id="work">
+        <div class="section-header">
+            <span class="section-subtitle">Portfolio</span>
+            <h2 class="section-title">Recent Creations</h2>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="work-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="corel">CorelDraw</button>
+            <button class="filter-btn" data-filter="canva">Canva</button>
+            <button class="filter-btn" data-filter="photoshop">Photoshop</button>
+        </div>
+
+        <div class="work-grid">
+            <!-- 👇 PROJECT 1 - CorelDraw Project (REPLACE WITH YOUR REAL PROJECT) -->
+            <div class="work-item" data-category="corel">
+                <div class="work-image">
+                    <!-- Replace with your REAL project image -->
+                    <img src="images/B.jpg" alt="Brand Identity Project" class="project-image">
+                    <div class="work-overlay">
+                        <!-- 👇 UPDATE WITH YOUR PROJECT DETAILS -->
+                        <h4>Church Program Design</h4>
+                        <p>CorelDraw · 2025</p>
+                        <div class="work-links">
+                            <a href="#"><i class="fas fa-search"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 👇 PROJECT 2 - Canva Project (REPLACE WITH YOUR REAL PROJECT) -->
+            <div class="work-item" data-category="canva">
+                <div class="work-image">
+                    <!-- Replace with your REAL project image -->
+                    <img src="images/sha.jpg" alt="Social Media Design" class="project-image">
+                    <div class="work-overlay">
+                        <!-- 👇 UPDATE WITH YOUR PROJECT DETAILS -->
+                        <h4>Shawarma Menu Design</h4>
+                        <p>Canva · 2025</p>
+                        <div class="work-links">
+                            <a href="#"><i class="fas fa-search"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 👇 PROJECT 3 - Photoshop Project (REPLACE WITH YOUR REAL PROJECT) -->
+            <div class="work-item" data-category="photoshop">
+                <div class="work-image">
+                    <!-- Replace with your REAL project image -->
+                    <img src="images/ICE CREAM.jpg" alt="Photo Manipulation" class="project-image">
+                    <div class="work-overlay">
+                        <!-- 👇 UPDATE WITH YOUR PROJECT DETAILS -->
+                        <h4>Ice Cream Flyer</h4>
+                        <p>Photoshop · 2025</p>
+                        <div class="work-links">
+                            <a href="#"><i class="fas fa-search"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 👇 PROJECT 4 - Another CorelDraw Project (REPLACE WITH YOUR REAL PROJECT) -->
+            <div class="work-item" data-category="corel">
+                <div class="work-image">
+                    <!-- Replace with your REAL project image -->
+                    <img src="images/hot kitchen.jpg" alt="Logo Collection" class="project-image">
+                    <div class="work-overlay">
+                        <!-- 👇 UPDATE WITH YOUR PROJECT DETAILS -->
+                        <h4>Hot Kitchen Restaurant Branding</h4>
+                        <p>CorelDraw · 2024</p>
+                        <div class="work-links">
+                            <a href="#"><i class="fas fa-search"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="work-cta">
+            <a href="#" class="btn-outline">View Full Portfolio <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION (update with real client names) -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header">
+            <span class="section-subtitle">Testimonials</span>
+            <h2 class="section-title">What Clients Say</h2>
+            <div class="section-divider"></div>
+        </div>
+
+        <div class="testimonials-slider">
+            <div class="testimonial-track">
+                <!-- 👇 TESTIMONIAL 1 - Replace with real client -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Morning Glory created an amazing brand identity for my restaurant. The logo and menu designs were perfect and really captured our vibe. Highly recommended!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">KA</div>
+                        <div class="author-info">
+                            <h5>Kofi Asante</h5>
+                            <p>Restaurant Owner</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 👇 TESTIMONIAL 2 - Replace with real client -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Her Canva designs for our social media increased engagement significantly. She understands our brand and delivers quickly. Great working with her!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AM</div>
+                        <div class="author-info">
+                            <h5>Abena Mensah</h5>
+                            <p>Marketing Director</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 👇 TESTIMONIAL 3 - Replace with real client -->
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Professional, creative, and always delivers on time. She helped us with our company brochure and business cards. Will definitely work with her again."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EO</div>
+                        <div class="author-info">
+                            <h5>Esi Owusu</h5>
+                            <p>Small Business Owner</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slider-dots"></div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION (update with your REAL contact info) -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-left">
+                <span class="contact-badge">Let's Work Together</span>
+                <h2>Ready to bring your ideas to life?</h2>
+                <p>Whether it's a CorelDraw project, a Canva design, or you just want to chat about design — I'm here to help.</p>
+                
+                <div class="contact-info">
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <!-- 👇 REPLACE WITH YOUR REAL EMAIL -->
+                            <a href="mailto:your.email@example.com">your.email@example.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <!-- 👇 REPLACE WITH YOUR REAL PHONE -->
+                            <a href="tel:+233XXXXXXXXX">+233 XX XXX XXXX</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Availability</h4>
+                            <p>Mon - Fri, 9am - 6pm</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="social-links">
+                    <!-- 👇 REPLACE WITH YOUR REAL SOCIAL MEDIA LINKS -->
+                    <a href="#" class="social-link"><i class="fab fa-behance"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="contact-right">
+                <form class="contact-form" id="contactForm">
+                    <h3>Send a Message</h3>
+                    
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <select id="projectType">
+                            <option value="" disabled selected>Project Type</option>
+                            <option value="corel">CorelDraw Design</option>
+                            <option value="canva">Canva Project</option>
+                            <option value="photoshop">Photoshop Work</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">
+                        Send Message
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION (optional - you can keep or remove) -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h3>Stay Creative ✨</h3>
+            <p>Subscribe for design tips, free resources, and updates on my design journey</p>
+            
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER (update with your info) -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-text">MG</span>
+                    <span class="logo-dot"></span>
+                </div>
+                <p>Graphic Designer · CorelDraw Expert · Canva Enthusiast</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-behance"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#work">Work</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Services</h4>
+                <ul>
+                    <li><a href="#">CorelDraw Design</a></li>
+                    <li><a href="#">Canva Graphics</a></li>
+                    <li><a href="#">Photo Editing</a></li>
+                    <li><a href="#">Brand Identity</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-contact">
+                <h4>Get In Touch</h4>
+                <!-- 👇 UPDATE WITH YOUR LOCATION -->
+                <p><i class="fas fa-map-marker-alt"></i> Accra, Ghana</p>
+                <!-- 👇 UPDATE WITH YOUR EMAIL -->
+                <p><i class="fas fa-envelope"></i> your.email@example.com</p>
+                <!-- 👇 UPDATE WITH YOUR PHONE -->
+                <p><i class="fas fa-phone"></i> +233 XX XXX XXXX</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Morning Glory. All rights reserved. | Crafted with <i class="fas fa-heart"></i> in CorelDraw & Code</p>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- SCROLL PROGRESS BAR -->
+    <div class="progress-bar-scroll" id="scrollProgress"></div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
